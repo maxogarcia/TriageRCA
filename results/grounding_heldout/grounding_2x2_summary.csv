@@ -1,0 +1,8 @@
+row,n_cases,n_scored,excl_parse_fail_label,excl_parse_fail_label_no_expl,excl_zero_expl_claims,excl_no_report,correct_high,correct_low,wrong_high,wrong_low,correct_high_pct,correct_low_pct,wrong_high_pct,wrong_low_pct,a10_correct_high_both,a10_correct_low_both,a10_correct_undetermined,a10_wrong_high_both,a10_wrong_low_both,a10_wrong_undetermined
+react,60,52,8,0,0,0,22,10,4,16,42%,19%,8%,31%,1,0,3,1,2,1
+retrieval_only,60,55,0,0,4,1,2,3,32,18,4%,5%,58%,33%,0,0,0,0,0,0
+no_critic,60,56,4,0,0,0,8,7,19,22,14%,12%,34%,39%,0,0,0,0,3,1
+code_rule,60,59,1,0,0,0,22,15,12,10,37%,25%,20%,17%,0,0,0,0,0,1
+hybrid_7b,60,60,0,0,0,0,22,20,8,10,37%,33%,13%,17%,0,0,0,0,0,0
+llm_only,60,55,5,0,0,0,25,15,11,4,45%,27%,20%,7%,0,0,2,1,2,0
+hybrid,60,52,8,0,0,0,26,16,3,7,50%,31%,6%,13%,1,2,3,0,1,1
